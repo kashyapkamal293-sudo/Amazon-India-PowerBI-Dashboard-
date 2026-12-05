@@ -25,3 +25,10 @@ An interactive 4-page Power BI dashboard analyzing **120K+ orders**, **₹72M+ n
 - Microsoft Power BI Desktop
 - Power Query (Data Cleaning & Transformation)
 - DAX (KPI Calculations)
+-
+-
+-
+-
+-
+-
+- Created by - Kamal
